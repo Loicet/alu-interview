@@ -1,4 +1,3 @@
-
 #!/usr/bin/python3
 """
 Minimum Operations
@@ -23,4 +22,3 @@ def minOperations(n):
         factor += 1
 
     return operations
-
